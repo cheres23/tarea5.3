@@ -13,6 +13,7 @@
 </head>
 <body>
   <h1>Listado de departamentos</h1>
+  <p>Consulta los departamentos disponibles.</p>
   <p id="mensaje">Cargando departamentos…</p>
   <table>
     <thead><tr><th>ID</th><th>Nombre</th></tr></thead>
