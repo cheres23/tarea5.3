@@ -12,7 +12,7 @@
   </style>
 </head>
 <body>
-  <h1>Departamentos de la empresa</h1>
+  <h1>Listado de departamentos</h1>
   <p id="mensaje">Cargando departamentos…</p>
   <table>
     <thead><tr><th>ID</th><th>Nombre</th></tr></thead>
